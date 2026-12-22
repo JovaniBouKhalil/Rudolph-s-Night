@@ -1,0 +1,8 @@
+run dqn_nomemory_lrdecay seed 2, 50 test nights, memory=False
+return 29.4 ± 13.6; deliveries 3.16; misses 2.22; crash rate 0.00
+reward check: corr(return, deliveries) = 0.997
+Q(s0) mean 15.59 vs discounted return mean 7.66 (bias +7.93)
+crash causes: {}
+nose Bright on 54.4% of steps; in fog > 0.45: 61.9%, in fog < 0.3: 38.9%
+mean altitude DQN 0.72 vs rule 0.40
+action frequencies: Climb+Bright 37.1%, Dive+Dim 26.2%, Level+Bright 13.8%, Climb+Dim 11.9%, Level+Dim 6.6%, Dive+Bright 3.1%, Level+Dim+Throw 0.8%, Climb+Bright+Throw 0.2%, Level+Bright+Throw 0.2%, Climb+Dim+Throw 0.1%, Dive+Bright+Throw 0.0%, Dive+Dim+Throw 0.0%

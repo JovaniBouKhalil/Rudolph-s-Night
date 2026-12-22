@@ -1,0 +1,8 @@
+run dqn_nomemory_v3_crash20 seed 0, 50 test nights, memory=False
+return 33.3 ± 11.4; deliveries 3.40; misses 0.70; crash rate 0.00
+reward check: corr(return, deliveries) = 0.996
+Q(s0) mean 9.61 vs discounted return mean 4.67 (bias +4.95)
+crash causes: {}
+nose Bright on 45.7% of steps; in fog > 0.45: 45.5%, in fog < 0.3: 45.3%
+mean altitude DQN 0.65 vs rule 0.40
+action frequencies: Climb+Dim 33.9%, Dive+Bright 22.5%, Dive+Dim 14.6%, Climb+Bright 14.4%, Level+Bright 8.3%, Level+Dim 5.7%, Level+Bright+Throw 0.5%, Climb+Bright+Throw 0.1%, Climb+Dim+Throw 0.0%, Dive+Dim+Throw 0.0%, Dive+Bright+Throw 0.0%, Level+Dim+Throw 0.0%

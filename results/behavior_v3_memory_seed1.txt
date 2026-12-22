@@ -1,0 +1,8 @@
+run dqn_memory_v3 seed 1, 50 test nights, memory=True
+return 76.1 ± 19.8; deliveries 8.00; misses 1.50; crash rate 0.24
+reward check: corr(return, deliveries) = 0.979
+Q(s0) mean 17.78 vs discounted return mean 12.91 (bias +4.87)
+crash causes: {'roof': 9, 'ground': 3}
+nose Bright on 23.9% of steps; in fog > 0.45: 19.4%, in fog < 0.3: 34.1%
+mean altitude DQN 0.45 vs rule 0.40
+action frequencies: Level+Dim 45.0%, Dive+Dim 17.8%, Climb+Bright 13.7%, Climb+Dim 11.4%, Dive+Bright 7.7%, Level+Bright 1.8%, Level+Dim+Throw 1.4%, Level+Bright+Throw 0.5%, Dive+Dim+Throw 0.3%, Climb+Bright+Throw 0.2%, Climb+Dim+Throw 0.1%, Dive+Bright+Throw 0.1%

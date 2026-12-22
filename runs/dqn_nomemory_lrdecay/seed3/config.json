@@ -1,0 +1,80 @@
+{
+  "name": "dqn_nomemory_lrdecay",
+  "seed": 3,
+  "memory": false,
+  "dqn": {
+    "total_steps": 600000,
+    "learning_rate": 0.00025,
+    "lr_final_frac": 0.1,
+    "buffer_size": 100000,
+    "learning_starts": 5000,
+    "batch_size": 128,
+    "train_freq": 4,
+    "gradient_steps": 1,
+    "target_update_interval": 1000,
+    "exploration_fraction": 0.3,
+    "exploration_initial_eps": 1.0,
+    "exploration_final_eps": 0.05,
+    "gamma": 0.99,
+    "net_arch": [
+      128,
+      128
+    ]
+  },
+  "env_overrides": {
+    "rewards.crash": -10
+  },
+  "env": {
+    "route_len": 200.0,
+    "n_houses": 10,
+    "n_gifts": 12,
+    "dawn_steps": 440,
+    "airspeed": 0.5,
+    "climb_rate": 0.025,
+    "ceiling": 1.0,
+    "ground": 0.02,
+    "jet_amp": 0.3,
+    "jet_k_range": [
+      1.0,
+      1.6
+    ],
+    "n_vortices": 3,
+    "vortex_core": 4.0,
+    "vortex_peak": 0.3,
+    "fog_base": 0.1,
+    "fog_altitude": 0.6,
+    "n_fog_banks": 6,
+    "fog_bank_width": [
+      8.0,
+      18.0
+    ],
+    "fog_bank_density": [
+      0.4,
+      0.8
+    ],
+    "fog_dim_threshold": 0.45,
+    "dim_range": 20.0,
+    "bright_range": 35.0,
+    "battery_steps": 50,
+    "odometry_noise": 0.15,
+    "chimney_half_width": 0.6,
+    "house_half_width": 3.0,
+    "roof_range": [
+      0.08,
+      0.25
+    ],
+    "drop_only_over_house": false,
+    "rewards": {
+      "hit": 10.0,
+      "miss": -1.0,
+      "crash": -10
+    },
+    "memory": false
+  },
+  "eval_every": 20000,
+  "eval_episodes": 20,
+  "validation_seed_start": 2000000,
+  "torch": "2.16.0+cpu",
+  "threads": 1,
+  "wall_time_s": 1246.3
+}

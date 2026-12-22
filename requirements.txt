@@ -1,0 +1,14 @@
+# Versions verified in a clean Python 3.12.1 environment (Windows 11, CPU only)
+gymnasium==1.4.0
+stable-baselines3==2.9.2
+torch==2.16.0
+numpy==2.5.5
+matplotlib==3.11.2
+pandas==3.1.2
+scipy==1.18.1
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+pillow==13.0.0
+tensorboard==2.22.0
+markdown==3.11.4
+pygame-ce==2.5.8

@@ -1,0 +1,8 @@
+run fine_crash10_lr25 seed 1, 15 test nights, memory=True
+return 86.5 ± 18.0; deliveries 8.80; misses 0.80; crash rate 0.07
+reward check: corr(return, deliveries) = 0.997
+Q(s0) mean 31.35 vs discounted return mean 20.68 (bias +10.67)
+crash causes: {'roof': 1}
+nose Bright on 16.5% of steps; in fog > 0.45: 13.9%, in fog < 0.3: 45.6%
+mean altitude DQN 0.86 vs rule 0.40
+action frequencies: Climb+Dim 56.6%, Level+Dim 20.2%, Level+Bright 7.9%, Dive+Dim 6.6%, Dive+Bright 5.2%, Climb+Bright+Throw 2.5%, Climb+Bright 0.9%
